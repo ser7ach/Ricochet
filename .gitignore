@@ -1,0 +1,16 @@
+# Executables
+*.exe
+Ricochet
+Ricochet-linux
+
+# Build artifacts
+*.syso
+rsrc_windows_*.syso
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
