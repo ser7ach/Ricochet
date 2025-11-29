@@ -1,0 +1,19 @@
+{
+    "RT_GROUP_ICON": {
+        "APP": {
+            "0": "../assets/image/icon.ico"
+        }
+    },
+    "RT_VERSION": {
+        "#1": {
+            "0409": {
+                "FileVersion": "1.0.0.0",
+                "ProductVersion": "1.0.0.0",
+                "CompanyName": "s7h",
+                "FileDescription": "Ricochet Physics",
+                "ProductName": "Ricochet",
+                "OriginalFilename": "Ricochet.exe"
+            }
+        }
+    }
+}
